@@ -283,7 +283,3 @@ The test suite covers:
 4. Open a pull request
 
 ---
-
-## License
-
-MIT — see [LICENSE](LICENSE).
