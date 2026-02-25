@@ -274,12 +274,3 @@ The test suite covers:
 **Per-target breakdown** — Each run JSON includes aggregated stats per target, making it easy to identify which endpoint is the bottleneck in a multi-service sweep.
 
 ---
-
-## Contributing
-
-1. Fork the repo and create a feature branch
-2. Make changes with tests
-3. Run `pytest -q` and `ruff check bench/ tests/`
-4. Open a pull request
-
----
